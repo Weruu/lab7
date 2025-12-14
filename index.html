@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Світ улюбленців – анімація квадратів</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lora:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Світ улюбленців</h1>
+      </header>
+
+      <div class="content-wrapper">
+        <aside class="sidebar left">
+          <nav>
+            <h2>Бічний контент Блок 2</h2>
+            <p>
+              📰 У притулку «Дружок» з’явилися нові цуценята, які шукають
+              господарів.
+            </p>
+            <p>
+              💡 Чи знали ви? Далматинці народжуються білими — плями з’являються
+              пізніше.
+            </p>
+            <p>
+              🔗 Корисне посилання:
+              <a
+                href="https://e-zoo.com.ua/ua/blog/razvitie-sshenkov-i-kotyat/5-sovetov-dlya-budusshikh-i-nyneshnikh-vladelcev-sshenkov-kotorye-pomogut-vospitat-prekrasnykh-sobak?srsltid=AfmBOop6JuI_hH_htis8OgERUH0iR5nandg7g34Elo-YfZB7fC1ju-Y9"
+                target="_blank"
+              >
+                10 порад з виховання цуценяти
+              </a>
+            </p>
+          </nav>
+        </aside>
+
+        <div class="main-and-center-content">
+          <main>
+            <h2>🐕 Ласкаво просимо до «Світу улюбленців»!</h2>
+            <p>
+              Наш сайт створений для тих, хто любить тварин і хоче знати про них
+              більше. Тут ви знайдете поради з догляду, зворушливі історії, а
+              також фото й відео, які подарують гарний настрій.
+            </p>
+            <p>
+              «Світ улюбленців» — це місце, де зустрічаються любов і турбота. Ми
+              розповідаємо про правильний догляд, ділимося цікавими історіями та
+              створюємо атмосферу, в якій тварини відчувають себе справжніми
+              членами сім’ї.
+            </p>
+            <img
+              src="https://i.pinimg.com/1200x/bd/6d/f0/bd6df08155889e2f77d55a88f77a8c89.jpg"
+              alt="Зображення"
+              class="responsive-img"
+            />
+          </main>
+
+          <div class="bottom-info">
+            <h2>Інформація</h2>
+            <p>
+              Маєте запитання, хочете поділитися історією або фото свого
+              улюбленця? Ми завжди відкриті до спілкування!
+            </p>
+            <button id="playBtn" class="control-btn">Play</button>
+          </div>
+        </div>
+
+        <aside class="sidebar right">
+          <h2>Меню Блок 4</h2>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="index-grid-page2.html">Поради з догляду</a></li>
+            <li><a href="index-traditional-page3.html">Фотоальбом</a></li>
+          </ul>
+          <div
+            id="eventsTableContainer"
+            class="events-table-container hidden"
+          ></div>
+        </aside>
+      </div>
+
+      <footer>
+        <h3>Блок 6: Футер</h3>
+        <p>📧 Email: petsworld@example.com</p>
+        <p>📱 Телефон: +380 99 123 45 67</p>
+      </footer>
+    </div>
+
+    <div id="work" class="work hidden">
+      <div class="controls">
+        <div class="buttons">
+          <button id="closeBtn" class="control-btn">Close</button>
+          <button id="startBtn" class="control-btn">Start</button>
+          <button id="reloadBtn" class="control-btn hidden">Reload</button>
+        </div>
+        <div id="messages" class="messages"></div>
+      </div>
+      <div id="anim" class="anim"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
